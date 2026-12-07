@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 430" role="img" aria-labelledby="title desc">
+<title id="title">先到达者等待时间的积分区域</title><desc id="desc">单位正方形用对角线分开到达次序，上三角等待时间为 y 减 x，下三角为 x 减 y。</desc>
+<rect width="560" height="430" rx="16" fill="#fff"/>
+<style>text{font-family:Arial,'PingFang SC','Microsoft YaHei',sans-serif;fill:#19364a;font-size:21px}.small{font-size:18px}.axis{stroke:#607d8b;stroke-width:2;fill:none}.guide{stroke:#8da7b5;stroke-width:1.5;stroke-dasharray:6 5;fill:none}.blue{fill:#087ca7}.orange{fill:#b75d31}</style>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8" fill="none" stroke="#607d8b"/></marker></defs>
+<text x="26" y="34">先到达者等待：W = |X − Y|</text><path d="M100 310V75H430Z" fill="#ccebf4"/><path d="M100 310H430V75Z" fill="#f5ddcd"/><path class="axis" d="M80 310H475 M100 330V53"/><path d="M100 75H430V310" fill="none" stroke="#8da7b5" stroke-width="2"/><path d="M100 310L430 75" stroke="#087ca7" stroke-width="3"/><text x="138" y="137" class="small">Y 后到</text><text x="145" y="170">y ＞ x：W = y − x</text><text x="232" y="264">x ＞ y：W = x − y</text><text x="310" y="122" class="small">y = x</text><text x="78" y="337">0</text><text x="421" y="337">1</text><text x="75" y="82">1</text><text x="477" y="316">x</text><text x="90" y="51">y</text><text x="32" y="379">联合密度：f(x,y) = 6x²y</text><text x="32" y="409" class="small">两三角形分别积分，再相加</text>
+</svg>

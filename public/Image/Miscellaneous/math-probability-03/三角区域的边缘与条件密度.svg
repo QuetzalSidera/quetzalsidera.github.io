@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 430" role="img" aria-labelledby="title desc">
+<title id="title">三角区域的边缘与条件密度</title>
+<desc id="desc">三角形顶点为零零、一一和二零。竖直截线的上界在 x 等于一处由 x 改为二减 x；水平截线的左右边界为 y 和二减 y。</desc>
+<rect width="560" height="430" rx="16" fill="#fff"/>
+<style>text{font-family:Arial,'PingFang SC','Microsoft YaHei',sans-serif;fill:#19364a;font-size:21px}.small{font-size:18px}.axis{stroke:#607d8b;stroke-width:2;fill:none}.guide{stroke:#8da7b5;stroke-width:1.5;stroke-dasharray:6 5;fill:none}</style>
+<text x="26" y="34">固定一个坐标，沿另一方向积分</text>
+<path d="M70 305L280 75L490 305Z" fill="#45acce" fill-opacity=".25" stroke="#087ca7" stroke-width="3"/>
+<path class="axis" d="M50 305H525 M70 325V54"/>
+<path class="guide" d="M280 75V305 M70 75H280"/>
+<path d="M165 305V201 M395 305V201" stroke="#b75d31" stroke-width="5"/>
+<path d="M154 213H406" stroke="#087ca7" stroke-width="5"/>
+<circle cx="154" cy="213" r="5" fill="#087ca7"/><circle cx="406" cy="213" r="5" fill="#087ca7"/>
+<text x="530" y="313">x</text><text x="60" y="52">y</text><text x="49" y="331">0</text><text x="272" y="332">1</text><text x="482" y="332">2</text><text x="42" y="81">1</text>
+<text x="132" y="146">y = x</text><text x="346" y="146">y = 2 − x</text>
+<text x="201" y="202" class="small">水平截线长度 2 − 2y</text>
+<text x="118" y="243" class="small">x = y</text><text x="390" y="243" class="small">x = 2 − y</text>
+<text x="42" y="374">竖线高度：x 或 2 − x，在 x = 1 处分段</text>
+<text x="42" y="408">横线端点：y &lt; x &lt; 2 − y，0 &lt; y &lt; 1</text>
+</svg>

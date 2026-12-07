@@ -169,6 +169,11 @@
   "阿洛娜与普拉娜": "/Image/Miscellaneous/essay-openai-image-2/阿洛娜与普拉娜.webp",
   "阿洛娜与普拉娜_原图": "/Image/Miscellaneous/essay-openai-image-2/阿洛娜与普拉娜_原图.webp",
 
+  "三事件差集辨析": "/Image/Miscellaneous/math-probability-01/三事件差集辨析.svg",
+  "几何概型会面区域": "/Image/Miscellaneous/math-probability-01/几何概型会面区域.svg",
+  "条件概率与全概率": "/Image/Miscellaneous/math-probability-01/条件概率与全概率.svg",
+  "概率事件文氏图": "/Image/Miscellaneous/math-probability-01/概率事件文氏图.svg",
+
   "cover": "/Image/Miscellaneous/operating-sys/cover.webp",
 
   "单一实例死锁": "/Image/Miscellaneous/operating-sys/synchronize/单一实例死锁.webp",
@@ -184,5 +189,43 @@
   "open-close": "/Image/Miscellaneous/robot-kinematics/open-close.webp",
   "table4-1": "/Image/Miscellaneous/robot-kinematics/table4-1.webp",
   "table4-1(2)": "/Image/Miscellaneous/robot-kinematics/table4-1(2).webp",
-  "旋量系": "/Image/Miscellaneous/robot-kinematics/旋量系.webp"
+  "旋量系": "/Image/Miscellaneous/robot-kinematics/旋量系.webp",
+
+  "概率密度与分布函数": "/Image/Miscellaneous/math-probability-02/概率密度与分布函数.svg",
+  "标准正态上侧分位数": "/Image/Miscellaneous/math-probability-02/标准正态上侧分位数.svg",
+  "随机截断与较短段": "/Image/Miscellaneous/math-probability-02/随机截断与较短段.svg",
+
+  "二维矩形概率与四项差分": "/Image/Miscellaneous/math-probability-03/二维矩形概率与四项差分.svg",
+  "联合与边缘分布四者关系": "/Image/Miscellaneous/math-probability-03/联合与边缘分布四者关系.svg",
+  "三角区域的边缘与条件密度": "/Image/Miscellaneous/math-probability-03/三角区域的边缘与条件密度.svg",
+  "抛物线区域的横纵截线": "/Image/Miscellaneous/math-probability-03/抛物线区域的横纵截线.svg",
+  "乘积变换的有效区域": "/Image/Miscellaneous/math-probability-03/乘积变换的有效区域.svg",
+
+  "期望方差与标准化": "/Image/Miscellaneous/math-probability-04/期望方差与标准化.svg",
+  "独立不相关与线性关系": "/Image/Miscellaneous/math-probability-04/独立不相关与线性关系.svg",
+  "先到达者等待时间的积分区域": "/Image/Miscellaneous/math-probability-04/先到达者等待时间的积分区域.svg",
+
+  "大数定律与中心极限的尺度": "/Image/Miscellaneous/math-probability-05/大数定律与中心极限的尺度.svg",
+  "二项正态近似的连续性修正": "/Image/Miscellaneous/math-probability-05/二项正态近似的连续性修正.svg",
+
+  "样本方差的自由度与平方和分解": "/Image/Miscellaneous/math-probability-06/样本方差的自由度与平方和分解.svg",
+  "正态总体的枢轴量选择": "/Image/Miscellaneous/math-probability-06/正态总体的枢轴量选择.svg",
+  "假设检验的尾部与两类错误": "/Image/Miscellaneous/math-probability-06/假设检验的尾部与两类错误.svg",
+
+  "余子式删除与符号棋盘": "/Image/Miscellaneous/math-linear-algebra/余子式删除与符号棋盘.svg",
+  "初等矩阵的左行右列": "/Image/Miscellaneous/math-linear-algebra/初等矩阵的左行右列.svg",
+  "施密特正交化的投影分解": "/Image/Miscellaneous/math-linear-algebra/施密特正交化的投影分解.svg",
+  "基变换与坐标变换方向": "/Image/Miscellaneous/math-linear-algebra/基变换与坐标变换方向.svg",
+  "齐次解空间与非齐次解集平移": "/Image/Miscellaneous/math-linear-algebra/齐次解空间与非齐次解集平移.svg",
+  "矩阵方程的按列拆分": "/Image/Miscellaneous/math-linear-algebra/矩阵方程的按列拆分.svg",
+  "相似变换的坐标交换关系": "/Image/Miscellaneous/math-linear-algebra/相似变换的坐标交换关系.svg",
+  "特征重数与对角化判据": "/Image/Miscellaneous/math-linear-algebra/特征重数与对角化判据.svg",
+  "二次型的两条化简路径": "/Image/Miscellaneous/math-linear-algebra/二次型的两条化简路径.svg",
+  "顺序主子式与正定判据": "/Image/Miscellaneous/math-linear-algebra/顺序主子式与正定判据.svg",
+
+  "双曲函数与反函数": "/Image/Miscellaneous/math-calculus/双曲函数与反函数.svg",
+  "函数极限的输入与输出控制": "/Image/Miscellaneous/math-calculus/函数极限的输入与输出控制.svg",
+  "余弦递推与误差压缩": "/Image/Miscellaneous/math-calculus/余弦递推与误差压缩.svg",
+  "凹函数的弦与切线": "/Image/Miscellaneous/math-calculus/凹函数的弦与切线.svg",
+  "指数方程的根数分离": "/Image/Miscellaneous/math-calculus/指数方程的根数分离.svg"
 }

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 490" role="img" aria-labelledby="title desc">
+<title id="title">联合与边缘分布四者关系</title>
+<desc id="desc">上排为联合分布函数与联合密度，下排为 X 的边缘分布函数与边缘密度。向下边缘化，向左积分，向右求导；密度关系以存在联合密度为前提。</desc>
+<rect width="600" height="490" rx="16" fill="#fff"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#087ca7"/></marker></defs>
+<style>text{font-family:Arial,'PingFang SC','Microsoft YaHei',sans-serif;fill:#19364a;font-size:21px}.small{font-size:19px}.box{fill:#edf7fb;stroke:#70b5ce;stroke-width:2}.arrow{stroke:#087ca7;stroke-width:2;fill:none;marker-end:url(#arrow)}</style>
+<text x="28" y="35">有联合密度时的四者关系</text>
+<rect class="box" x="28" y="104" width="202" height="89" rx="12"/>
+<rect class="box" x="370" y="104" width="202" height="89" rx="12"/>
+<rect class="box" x="28" y="328" width="202" height="89" rx="12"/>
+<rect class="box" x="370" y="328" width="202" height="89" rx="12"/>
+<g text-anchor="middle"><text x="129" y="139">联合分布函数</text><text x="129" y="171">F(x,y)</text><text x="471" y="139">联合密度</text><text x="471" y="171">f(x,y)</text><text x="129" y="363">边缘分布函数</text><text x="129" y="395">F<tspan baseline-shift="sub" font-size="15">X</tspan>(x)</text><text x="471" y="363">边缘密度</text><text x="471" y="395">f<tspan baseline-shift="sub" font-size="15">X</tspan>(x)</text>
+<text x="300" y="86" class="small">混合偏导</text><text x="300" y="180" class="small">双重累积积分</text><text x="300" y="310" class="small">对 x 求导</text><text x="300" y="405" class="small">累积积分</text></g>
+<path class="arrow" d="M242 116H357"/><path class="arrow" d="M357 150H242"/>
+<path class="arrow" d="M242 340H357"/><path class="arrow" d="M357 374H242"/>
+<path class="arrow" d="M129 204V315"/><path class="arrow" d="M471 204V315"/>
+<rect x="31" y="242" width="196" height="33" fill="#fff"/><rect x="370" y="242" width="203" height="33" fill="#fff"/>
+<text x="129" y="265" text-anchor="middle" class="small">令 y → +∞</text><text x="471" y="265" text-anchor="middle" class="small">对 y 全轴积分</text>
+<text x="28" y="463" class="small">向下消去另一变量；向左右转换 F 与 f</text>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 640" role="img" aria-labelledby="title desc">
+<title id="title">乘积变换的有效区域</title>
+<desc id="desc">原区域为零小于 x 小于二、零小于 y 小于一的矩形。设 u 等于 xy、v 等于 y，区域变为零小于 v 小于一、零小于 u 小于二 v。给定 u 时，v 从 u 除以二积分到一，且零小于 u 小于二。</desc>
+<rect width="560" height="640" rx="16" fill="#fff"/>
+<style>text{font-family:Arial,'PingFang SC','Microsoft YaHei',sans-serif;fill:#19364a;font-size:22px}.small{font-size:19px}.axis{stroke:#607d8b;stroke-width:2;fill:none}.guide{stroke:#8da7b5;stroke-width:1.5;stroke-dasharray:6 5;fill:none}</style>
+<text x="26" y="35">原区域 → 全部不等式换元 → 新区域</text>
+<rect x="95" y="78" width="350" height="139" fill="#45acce" fill-opacity=".3" stroke="#087ca7" stroke-width="3"/>
+<path class="axis" d="M75 217H490 M95 237V58"/>
+<text x="495" y="225">x</text><text x="83" y="54">y</text><text x="70" y="242">0</text><text x="437" y="243">2</text><text x="67" y="85">1</text><text x="167" y="139">0 &lt; x &lt; 2</text><text x="167" y="176">0 &lt; y &lt; 1</text>
+<text x="82" y="287">u = xy，v = y；反解 x = u/v</text>
+<path d="M95 525V356H445Z" fill="#45acce" fill-opacity=".3" stroke="#087ca7" stroke-width="3"/>
+<path class="axis" d="M75 525H490 M95 545V331"/>
+<path d="M287.5 432.1V356" stroke="#b75d31" stroke-width="5"/>
+<path class="guide" d="M287.5 432.1V525 M95 432.1H287.5"/>
+<text x="495" y="533">u</text><text x="83" y="328">v</text><text x="70" y="549">0</text><text x="437" y="551">2</text><text x="67" y="363">1</text><text x="280" y="552">u</text>
+<text x="22" y="440" class="small">u/2</text><text x="337" y="434">v = u/2</text><text x="124" y="388" class="small">固定 u</text><text x="306" y="387" class="small">v 向上积分</text>
+<text x="64" y="593">0 &lt; u &lt; 2，u/2 &lt; v &lt; 1</text><text x="64" y="625" class="small">边缘密度对 v 积分，不能仍取原下限 0</text>
+</svg>

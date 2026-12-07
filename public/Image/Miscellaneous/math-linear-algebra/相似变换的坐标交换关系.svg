@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 420" role="img" aria-labelledby="title desc">
+  <title id="title">相似变换的坐标交换关系</title>
+  <desc id="desc">新坐标 y 先乘 P 后作用 A，与先作用 B 后乘 P 的结果相同，因此 AP=PB，B=P 的逆乘 A 乘 P。</desc>
+  <rect width="560" height="420" rx="16" fill="#fff"/>
+  <style>text{font-family:Arial,'PingFang SC','Microsoft YaHei',sans-serif;font-size:23px;fill:#19364a}.small{font-size:18px}.blue{fill:#087ca7}.orange{fill:#b75d31}</style>
+  <defs>
+    <marker id="blue" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#087ca7"/></marker>
+    <marker id="orange" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#b75d31"/></marker>
+  </defs>
+  <text x="28" y="38">同一变换，两组坐标</text>
+  <rect x="28" y="64" width="504" height="94" rx="10" fill="#e5f3f8"/>
+  <rect x="28" y="222" width="504" height="94" rx="10" fill="#fbf0e9"/>
+  <text x="46" y="92" class="small blue">新基下</text>
+  <text x="46" y="250" class="small orange">原基下</text>
+  <text x="111" y="132">y</text><text x="406" y="132">By</text>
+  <text x="84" y="290">x = Py</text><text x="399" y="290">Ax</text>
+  <path d="M163 124H373" stroke="#087ca7" stroke-width="2.5" marker-end="url(#blue)"/>
+  <text x="242" y="113" class="small blue">作用 B</text>
+  <path d="M174 282H373" stroke="#b75d31" stroke-width="2.5" marker-end="url(#orange)"/>
+  <text x="242" y="271" class="small orange">作用 A</text>
+  <path d="M118 166V220M422 166V220" stroke="#087ca7" stroke-width="2.5" marker-end="url(#blue)"/>
+  <text x="132" y="199" class="small blue">乘 P</text><text x="436" y="199" class="small blue">乘 P</text>
+  <text x="280" y="355" text-anchor="middle">APy = PBy　⇒　AP = PB</text>
+  <text x="280" y="391" text-anchor="middle" class="small">P 可逆　⇒　B = P⁻¹AP</text>
+</svg>

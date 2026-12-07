@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 430" role="img" aria-labelledby="title desc">
+<title id="title">抛物线区域的横纵截线</title>
+<desc id="desc">有效区域位于 y 等于一减 x 平方和横轴之间。水平截线在给定零到一之间的 y 时，从负根号一减 y 延伸到正根号一减 y。</desc>
+<rect width="560" height="430" rx="16" fill="#fff"/>
+<style>text{font-family:Arial,'PingFang SC','Microsoft YaHei',sans-serif;fill:#19364a;font-size:21px}.small{font-size:18px}.axis{stroke:#607d8b;stroke-width:2;fill:none}.guide{stroke:#8da7b5;stroke-width:1.5;stroke-dasharray:6 5;fill:none}</style>
+<text x="26" y="34">水平截线要保留左右两个根</text>
+<path d="M70 300Q280 -140 490 300Z" fill="#45acce" fill-opacity=".25"/>
+<path d="M70 300Q280 -140 490 300" stroke="#087ca7" stroke-width="3" fill="none"/>
+<path class="axis" d="M48 300H525 M280 322V52"/>
+<path class="guide" d="M131.5 190V300 M428.5 190V300"/>
+<path d="M131.5 190H428.5" stroke="#087ca7" stroke-width="5"/>
+<path d="M385 300V135" stroke="#b75d31" stroke-width="5"/>
+<text x="530" y="307">x</text><text x="268" y="50">y</text><text x="258" y="325">0</text><text x="58" y="327">−1</text><text x="482" y="327">1</text><text x="256" y="84">1</text>
+<text x="335" y="78">y = 1 − x²</text><text x="165" y="177" class="small">给定 y：沿水平方向积分</text>
+<text x="62" y="223" class="small">−√(1−y)</text><text x="414" y="223" class="small">√(1−y)</text>
+<text x="55" y="373">竖线：0 &lt; y &lt; 1 − x²，−1 &lt; x &lt; 1</text>
+<text x="55" y="408">横线：−√(1−y) &lt; x &lt; √(1−y)</text>
+</svg>

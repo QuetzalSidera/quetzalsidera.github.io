@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 440" role="img" aria-labelledby="title desc">
+  <title id="title">特征重数与对角化判据</title>
+  <desc id="desc">代数重数 a 是特征根的重数，几何重数 g 是特征空间维数，满足一小于等于 g 小于等于 a。在特征多项式完全分裂的数域内，每个特征值均有 g=a，等价于可对角化。</desc>
+  <rect width="560" height="440" rx="16" fill="#fff"/>
+  <style>text{font-family:Arial,'PingFang SC','Microsoft YaHei',sans-serif;font-size:22px;fill:#19364a}.small{font-size:18px}.blue{fill:#087ca7}.orange{fill:#b75d31}</style>
+  <text x="28" y="38">先比较每个根，再汇总独立方向</text>
+  <rect x="28" y="60" width="504" height="80" rx="10" fill="#e5f3f8"/>
+  <text x="46" y="92" class="blue">代数重数 a：特征根的重复次数</text>
+  <text x="46" y="122" class="small">几何重数 g：特征空间的维数</text>
+  <text x="280" y="177" text-anchor="middle">1 ≤ g ≤ a　　g = n − r(A − λE)</text>
+  <rect x="28" y="198" width="244" height="94" rx="10" fill="#e5f3f8"/>
+  <rect x="288" y="198" width="244" height="94" rx="10" fill="#fbf0e9"/>
+  <text x="150" y="232" text-anchor="middle" class="blue">每个根都有 g = a</text>
+  <text x="150" y="267" text-anchor="middle" class="small">独立特征向量凑足 n 个</text>
+  <text x="410" y="232" text-anchor="middle" class="orange">有根满足 g &lt; a</text>
+  <text x="410" y="267" text-anchor="middle" class="small">独立方向不足 n 个</text>
+  <path d="M150 300V326M410 300V326" stroke="#19364a" stroke-width="2"/>
+  <text x="150" y="355" text-anchor="middle" class="blue">可对角化</text>
+  <text x="410" y="355" text-anchor="middle" class="orange">不可对角化</text>
+  <text x="280" y="399" text-anchor="middle" class="small">前提：特征多项式在所讨论数域内</text>
+  <text x="280" y="425" text-anchor="middle" class="small">能完全分解为一次因子</text>
+</svg>

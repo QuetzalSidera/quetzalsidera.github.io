@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 480" role="img" aria-labelledby="title desc">
+  <title id="title">顺序主子式与正定判据</title>
+  <desc id="desc">顺序主子式固定取左上角，第一阶取 a11，第二阶取前两行前两列，逐步扩大到第 n 阶的整个矩阵。对实对称矩阵，全部顺序主子式严格大于零，等价于正定。</desc>
+  <rect width="560" height="480" rx="16" fill="#fff"/>
+  <style>text{font-family:Arial,'PingFang SC','Microsoft YaHei',sans-serif;font-size:22px;fill:#19364a}.small{font-size:18px}.blue{fill:#087ca7}.orange{fill:#b75d31}</style>
+  <text x="28" y="38">顺序主子式：固定从左上角扩大</text>
+  <rect x="82" y="76" width="346" height="188" rx="10" fill="#f4f7f9" stroke="#19364a" stroke-width="1.5"/>
+  <rect x="92" y="86" width="208" height="112" rx="8" fill="#e5f3f8" stroke="#087ca7" stroke-width="2"/>
+  <rect x="102" y="96" width="72" height="42" rx="5" fill="#fbf0e9" stroke="#b75d31" stroke-width="2"/>
+  <text x="138" y="125" text-anchor="middle">a₁₁</text><text x="249" y="125" text-anchor="middle">a₁₂</text><text x="372" y="125" text-anchor="middle">⋯</text>
+  <text x="138" y="181" text-anchor="middle">a₂₁</text><text x="249" y="181" text-anchor="middle">a₂₂</text><text x="372" y="181" text-anchor="middle">⋯</text>
+  <text x="138" y="240" text-anchor="middle">⋮</text><text x="249" y="240" text-anchor="middle">⋮</text><text x="372" y="240" text-anchor="middle">aₙₙ</text>
+  <path d="M32 81V259M32 81H49M32 259H49M461 81V259M444 81H461M444 259H461" fill="none" stroke="#19364a" stroke-width="2.5"/>
+  <text x="102" y="301" class="small orange">Δ₁：橙框行列式</text>
+  <text x="102" y="332" class="small blue">Δ₂：蓝框行列式</text>
+  <text x="102" y="363" class="small">Δₙ = det A：整个矩阵的行列式</text>
+  <rect x="28" y="389" width="504" height="68" rx="10" fill="#e5f3f8"/>
+  <text x="280" y="416" text-anchor="middle" class="small">实对称前提下：A 正定</text>
+  <text x="280" y="445" text-anchor="middle">⇔　Δ₁ &gt; 0，Δ₂ &gt; 0，…，Δₙ &gt; 0</text>
+</svg>

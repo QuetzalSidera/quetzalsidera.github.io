@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 430" role="img" aria-labelledby="title desc">
+<title id="title">二维矩形概率与四项差分</title>
+<desc id="desc">分布函数累积左下方区域。由 F(b,d) 减去 F(a,d) 和 F(b,c)，再补回 F(a,c)，保留 a 到 b、c 到 d 的目标矩形。图的左下边缘只截取显示有限部分。</desc>
+<rect width="560" height="430" rx="16" fill="#fff"/>
+<style>text{font-family:Arial,'PingFang SC','Microsoft YaHei',sans-serif;fill:#19364a;font-size:21px}.small{font-size:18px}.axis{stroke:#607d8b;stroke-width:2;fill:none}.guide{stroke:#8da7b5;stroke-width:1.5;stroke-dasharray:6 5;fill:none}</style>
+<text x="26" y="34">累积左下方，再用容斥截取矩形</text>
+<rect x="65" y="82" width="395" height="250" fill="#edf4f7"/>
+<rect x="65" y="82" width="145" height="250" fill="#c9dce6"/>
+<rect x="65" y="232" width="395" height="100" fill="#c9dce6" fill-opacity=".8"/>
+<rect x="210" y="82" width="250" height="150" fill="#45acce" fill-opacity=".55" stroke="#087ca7" stroke-width="3"/>
+<path class="axis" d="M45 332H505 M65 350V58"/>
+<path class="guide" d="M210 65V345 M460 65V345 M50 82H482 M50 232H482"/>
+<text x="511" y="339">x</text><text x="57" y="55">y</text>
+<text x="203" y="362">a</text><text x="453" y="362">b</text><text x="28" y="239">c</text><text x="28" y="90">d</text>
+<text x="260" y="147">目标矩形</text><text x="247" y="181" class="small">a &lt; X ≤ b，c &lt; Y ≤ d</text>
+<text x="80" y="160" class="small">减去</text><text x="80" y="187" class="small">左侧条带</text>
+<text x="280" y="275" class="small">减去下侧条带</text>
+<text x="82" y="271" class="small">重复减去</text><text x="82" y="298" class="small">补回一次</text>
+<text x="58" y="402">F(b,d) − F(a,d) − F(b,c) + F(a,c)</text>
+</svg>

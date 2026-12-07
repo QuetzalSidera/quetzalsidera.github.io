@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="430" viewBox="0 0 600 430" role="img" aria-labelledby="title desc">
+  <title id="title">会面问题的几何概型</title>
+  <desc id="desc">横纵坐标分别为甲乙在零到六十分钟内的到达时间。样本空间为边长六十的正方形，等待二十分钟能够会面的区域为两条直线 y=x+20 与 y=x-20 之间的蓝色带状区域。</desc>
+  <defs>
+    <marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#223849"/></marker>
+  </defs>
+  <rect width="600" height="430" rx="18" fill="#f7fbfd"/>
+  <g font-family="system-ui, sans-serif" fill="#223849">
+    <text x="24" y="32" font-size="18" font-weight="600">独立、均匀到达：|x − y| ≤ 20</text>
+    <rect x="70" y="65" width="300" height="300" fill="#fff" stroke="#a8b9c5" stroke-width="1.5"/>
+    <path d="M70 365L70 265L270 65L370 65L370 165L170 365Z" fill="#83c8df"/>
+    <path d="M70 265L270 65 M170 365L370 165" fill="none" stroke="#28799b" stroke-width="2"/>
+    <path d="M70 365L370 65" fill="none" stroke="#28799b" stroke-width="1.5" stroke-dasharray="5 4"/>
+    <path d="M70 378V48 M57 365H401" fill="none" stroke="#223849" stroke-width="1.8" marker-end="url(#arrow)"/>
+    <text x="50" y="386" font-size="15">0</text>
+    <text x="158" y="387" font-size="15">20</text>
+    <text x="258" y="387" font-size="15">40</text>
+    <text x="358" y="387" font-size="15">60</text>
+    <text x="42" y="270" font-size="15">20</text>
+    <text x="42" y="70" font-size="15">60</text>
+    <text x="411" y="371" font-size="16">x：甲到达时间</text>
+    <text x="77" y="53" font-size="16">y：乙到达时间</text>
+    <text x="91" y="108" font-size="15">未会面</text>
+    <text x="298" y="327" font-size="15">未会面</text>
+    <text x="190" y="226" font-size="18">会面区域</text>
+    <text x="396" y="140" font-size="16">上界 y = x + 20</text>
+    <text x="396" y="179" font-size="16">下界 y = x − 20</text>
+    <text x="396" y="238" font-size="16">两侧空白三角形</text>
+    <text x="396" y="268" font-size="16">直角边均为 40</text>
+    <text x="70" y="412" font-size="16">蓝色面积 / 正方形面积 = 1 − 40² / 60² = 5/9</text>
+  </g>
+</svg>

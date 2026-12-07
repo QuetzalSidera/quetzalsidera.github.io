@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 520" role="img" aria-labelledby="title desc">
+  <title id="title">二次型的两条化简路径</title>
+  <desc id="desc">一般可逆换元用 C 的转置乘 A 乘 C 化为对角矩阵 D，再缩放为规范型。正交换元用 Q 的转置乘 A 乘 Q，等于 Q 的逆乘 A 乘 Q，得到特征值对角矩阵，再缩放为规范型。两者惯性相同。</desc>
+  <rect width="560" height="520" rx="16" fill="#fff"/>
+  <style>text{font-family:Arial,'PingFang SC','Microsoft YaHei',sans-serif;font-size:22px;fill:#19364a}.small{font-size:18px}.blue{fill:#087ca7}.orange{fill:#b75d31}</style>
+  <defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#19364a"/></marker></defs>
+  <text x="28" y="38">从实对称 A 出发，惯性始终不变</text>
+  <rect x="28" y="60" width="244" height="88" rx="10" fill="#e5f3f8"/>
+  <text x="150" y="94" text-anchor="middle" class="blue">可逆换元 x = Cy</text>
+  <text x="150" y="128" text-anchor="middle" class="small">配方：消去混合项</text>
+  <rect x="288" y="60" width="244" height="88" rx="10" fill="#fbf0e9"/>
+  <text x="410" y="94" text-anchor="middle" class="orange">正交换元 x = Qy</text>
+  <text x="410" y="128" text-anchor="middle" class="small">标准正交特征基</text>
+  <path d="M150 156V190" stroke="#19364a" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M410 156V190" stroke="#19364a" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="150" y="224" text-anchor="middle" class="blue">CᵀAC = D</text>
+  <text x="150" y="256" text-anchor="middle" class="small">对角元不必是特征值</text>
+  <text x="410" y="224" text-anchor="middle" class="orange">QᵀAQ = Q⁻¹AQ = Λ</text>
+  <text x="410" y="256" text-anchor="middle" class="small">对角元一定是特征值</text>
+  <path d="M150 275V326" stroke="#19364a" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M410 275V326" stroke="#19364a" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="150" y="307" text-anchor="middle" class="small">可逆缩放</text>
+  <text x="410" y="307" text-anchor="middle" class="small">可逆缩放</text>
+  <rect x="28" y="342" width="504" height="92" rx="10" fill="#e5f3f8"/>
+  <text x="280" y="377" text-anchor="middle">同一规范型：diag(E<tspan baseline-shift="sub" font-size="16">p</tspan>, −E<tspan baseline-shift="sub" font-size="16">q</tspan>, 0)</text>
+  <text x="280" y="410" text-anchor="middle" class="small">p 个正方向，q 个负方向，n − p − q 个零方向</text>
+  <text x="280" y="470" text-anchor="middle" class="small">正交路径保留特征值；缩放后一般不再正交</text>
+  <text x="280" y="501" text-anchor="middle" class="small">零系数变量也须保留，保证总换元可逆</text>
+</svg>
