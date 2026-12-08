@@ -1,6 +1,6 @@
 ---
 title: 科学幸福主义
-date: 2026-12-05
+date: 2026-12-08
 tags: [ 文化 ]
 kind: article
 collection: 文化
